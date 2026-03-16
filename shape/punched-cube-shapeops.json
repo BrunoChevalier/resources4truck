@@ -300,7 +300,7 @@
                 }
               },
               "leader": {
-                "BSplineCurve": {
+                "BsplineCurve": {
                   "knot_vec": [
                     0.0,
                     0.0,
@@ -467,7 +467,7 @@
                 }
               },
               "leader": {
-                "BSplineCurve": {
+                "BsplineCurve": {
                   "knot_vec": [
                     0.0,
                     0.0,
@@ -634,7 +634,7 @@
                 }
               },
               "leader": {
-                "BSplineCurve": {
+                "BsplineCurve": {
                   "knot_vec": [
                     0.0,
                     0.0,
@@ -801,7 +801,7 @@
                 }
               },
               "leader": {
-                "BSplineCurve": {
+                "BsplineCurve": {
                   "knot_vec": [
                     0.0,
                     0.0,
@@ -1088,7 +1088,7 @@
                 }
               },
               "leader": {
-                "BSplineCurve": {
+                "BsplineCurve": {
                   "knot_vec": [
                     0.0,
                     0.0,
@@ -1255,7 +1255,7 @@
                 }
               },
               "leader": {
-                "BSplineCurve": {
+                "BsplineCurve": {
                   "knot_vec": [
                     0.0,
                     0.0,
@@ -1422,7 +1422,7 @@
                 }
               },
               "leader": {
-                "BSplineCurve": {
+                "BsplineCurve": {
                   "knot_vec": [
                     0.0,
                     0.0,
@@ -1589,7 +1589,7 @@
                 }
               },
               "leader": {
-                "BSplineCurve": {
+                "BsplineCurve": {
                   "knot_vec": [
                     0.0,
                     0.0,
